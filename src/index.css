@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&display=swap');
+
+:root {
+  /* Light Theme */
+  --bg-color: #f2f2f2;
+  --element-bg: #ffffff;
+  --text-color: #111517;
+  --text-secondary: #6c757d;
+  --input-placeholder: #6c757d;
+  --border-color: #e5e5e5;
+  --hover-color: #f9f9f9;
+  --shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="dark"] {
+  /* Dark Theme */
+  --bg-color: #202c37;
+  --element-bg: #2b3945;
+  --text-color: #ffffff;
+  --text-secondary: #aebbc9;
+  --input-placeholder: #aebbc9;
+  --border-color: #344452;
+  --hover-color: #3d4f61;
+  --shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito Sans', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
