@@ -1,0 +1,35 @@
+.search-bar {
+  background-color: var(--element-bg);
+  border-radius: 4px;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  max-width: 400px;
+  width: 100%;
+}
+
+.search-bar__icon {
+  font-size: 1rem;
+  margin-right: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.search-bar__input {
+  border: none;
+  background: transparent;
+  color: var(--text-color);
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 0.875rem;
+  padding: 1rem 0;
+  width: 100%;
+  outline: none;
+}
+
+.search-bar__input::placeholder {
+  color: var(--input-placeholder);
+}
+
+.search-bar__input:focus {
+  outline: none;
+}
