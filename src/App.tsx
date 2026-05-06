@@ -12,7 +12,7 @@ function App() {
           <header className="app-header">
             <div className="app-header__content">
               <Link to="/" className="logo">
-                🌍 REST Countries API
+                Where in the world?
               </Link>
               <ThemeToggle />
             </div>

@@ -1,27 +1,36 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
-  /* Light Theme */
-  --bg-color: #f2f2f2;
-  --element-bg: #ffffff;
+  /* Light Mode - Scandinavian Dashboard Style */
+  --bg-color: #FAFAFA;
+  --card-bg: #ffffff;
   --text-color: #111517;
-  --text-secondary: #6c757d;
-  --input-placeholder: #6c757d;
+  --text-secondary: #848484;
+  --input-bg: #ffffff;
+  --input-placeholder: #848484;
   --border-color: #e5e5e5;
-  --hover-color: #f9f9f9;
-  --shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  --hover-color: #f5f5f5;
+  --shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-hover: 0 6px 20px rgba(0, 0, 0, 0.1);
+  --radius-sm: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
 }
 
 [data-theme="dark"] {
-  /* Dark Theme */
+  /* Dark Mode */
   --bg-color: #202c37;
-  --element-bg: #2b3945;
+  --card-bg: #2b3945;
   --text-color: #ffffff;
   --text-secondary: #aebbc9;
+  --input-bg: #2b3945;
   --input-placeholder: #aebbc9;
   --border-color: #344452;
   --hover-color: #3d4f61;
-  --shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  --shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.15);
+  --shadow-hover: 0 6px 20px rgba(0, 0, 0, 0.25);
 }
 
 * {
@@ -31,11 +40,12 @@
 }
 
 body {
-  font-family: 'Nunito Sans', sans-serif;
+  font-family: 'Inter', 'Nunito Sans', sans-serif;
   background-color: var(--bg-color);
   color: var(--text-color);
   transition: background-color 0.3s ease, color 0.3s ease;
   min-height: 100vh;
+  line-height: 1.6;
 }
 
 #root {

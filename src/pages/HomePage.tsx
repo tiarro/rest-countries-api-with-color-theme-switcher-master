@@ -59,11 +59,6 @@ const HomePage: React.FC = () => {
 
   return (
     <div className="home-page">
-      <header className="home-page__header">
-        <h1>REST Countries API</h1>
-        <p>Explore countries around the world</p>
-      </header>
-
       <div className="home-page__filters">
         <SearchBar value={searchTerm} onChange={setSearchTerm} />
         <RegionFilter value={selectedRegion} onChange={setSelectedRegion} />

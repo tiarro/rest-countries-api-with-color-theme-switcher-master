@@ -5,16 +5,17 @@
 }
 
 .app-header {
-  background-color: var(--element-bg);
-  box-shadow: var(--shadow);
-  padding: 1rem 2rem;
+  background-color: var(--card-bg);
+  box-shadow: var(--shadow-soft);
+  padding: 1.25rem 2rem;
   position: sticky;
   top: 0;
   z-index: 100;
+  transition: background-color 0.3s ease;
 }
 
 .app-header__content {
-  max-width: 1400px;
+  max-width: 1440px;
   margin: 0 auto;
   display: flex;
   justify-content: space-between;
@@ -22,10 +23,11 @@
 }
 
 .logo {
-  font-size: 1.25rem;
+  font-size: 1.5rem;
   font-weight: 800;
   color: var(--text-color);
   text-decoration: none;
+  letter-spacing: -0.02em;
 }
 
 .logo:hover {
@@ -34,6 +36,7 @@
 
 .app-main {
   flex: 1;
+  padding: 3rem 2rem;
 }
 
 @media (max-width: 768px) {
@@ -42,6 +45,10 @@
   }
 
   .logo {
-    font-size: 1rem;
+    font-size: 1.25rem;
+  }
+
+  .app-main {
+    padding: 2rem 1.5rem;
   }
 }

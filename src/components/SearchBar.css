@@ -1,17 +1,24 @@
 .search-bar {
-  background-color: var(--element-bg);
-  border-radius: 4px;
-  box-shadow: var(--shadow);
+  background-color: var(--input-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
   display: flex;
   align-items: center;
   padding: 0 1.5rem;
-  max-width: 400px;
+  max-width: 480px;
   width: 100%;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.search-bar:focus-within {
+  box-shadow: var(--shadow-card);
+  border-color: var(--border-color);
 }
 
 .search-bar__icon {
-  font-size: 1rem;
-  margin-right: 0.75rem;
+  font-size: 1.125rem;
+  margin-right: 1rem;
   color: var(--text-secondary);
 }
 
@@ -19,15 +26,17 @@
   border: none;
   background: transparent;
   color: var(--text-color);
-  font-family: 'Nunito Sans', sans-serif;
-  font-size: 0.875rem;
-  padding: 1rem 0;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 1.125rem 0;
   width: 100%;
   outline: none;
+  font-weight: 500;
 }
 
 .search-bar__input::placeholder {
   color: var(--input-placeholder);
+  font-weight: 400;
 }
 
 .search-bar__input:focus {
